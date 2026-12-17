@@ -15,7 +15,11 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="MessagePack" Version="4.0.0" />
+    <PackageReference Include="MessagePack" Version="4.1.1" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="11.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="11.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Logging" Version="11.0.1" />
+    <PackageReference Include="YamlDotNet" Version="18.1.1" />
   </ItemGroup>
 
 </Project>
